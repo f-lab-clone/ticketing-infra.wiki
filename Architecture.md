@@ -25,4 +25,4 @@
 
 <img src="https://github.com/f-lab-clone/ticketing-infra/assets/41976906/a339e687-bd8c-4662-938b-3fe2500406cd"/>
 
-> 자세한 내용은 [링크](https://github.com/f-lab-clone/ticketing-infra/issues/43#issuecomment-1704328008) 참고
+> 자세한 내용은 [링크](https://github.com/f-lab-clone/ticketing-infra/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD#%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%9D%84-%EA%B5%AC%EC%84%B1%ED%96%88%EB%8A%94%EA%B0%80) 참고
