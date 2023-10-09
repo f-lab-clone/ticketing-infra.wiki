@@ -32,6 +32,20 @@ sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
 ```
 > https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
+## [eksctl 설치](https://eksctl.io/installation/)
+
+```bash
+# Linux
+ARCH=amd64
+PLATFORM=$(uname -s)_$ARCH
+curl -sLO "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_$PLATFORM.tar.gz"
+# (Optional) Verify checksum
+curl -sL "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_checksums.txt" | grep $PLATFORM | sha256sum --check
+tar -xzf eksctl_$PLATFORM.tar.gz -C /tmp && rm eksctl_$PLATFORM.tar.gz
+sudo mv /tmp/eksctl /usr/local/bin
+```
+> https://eksctl.io/installation/
+
 ## [kubectl 설정](https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/install-kubectl.html)
 
 ```bash
