@@ -1,4 +1,4 @@
-# Terraform 
+# 1. Terraform 
 
 Terraform을 통해 Infra as a code를 사용한다
 
@@ -61,7 +61,7 @@ DBMS를 위한 컴퓨팅 머신 1대 (=> AWS에서는 RDS)
 > https://github.com/f-lab-clone/ticketing-infra/commits/main
 
 
-# Containerization 
+# 2. Containerization 
 
 [왜 굳이 도커(컨테이너)를 써야 하나요?](https://www.44bits.io/ko/post/why-should-i-use-docker-container)를 꼭 읽어보세요. (이 글 대부분의 내용의 출처입니다)
 
@@ -157,7 +157,7 @@ container란? 운영체제 수준의 가상화 기술로 리눅스 커널을 공
 컨테이너는 Image를 통해 실제로 실행되고 있는 Instance이다.
 - Instnace가 `setValue()`등을 통해 변경 가능하듯, Container도 변경 가능하다.
 
-# EKS
+# 3. EKS
 
 ##  왜 Kubernetes가 필요나요?
 
@@ -238,7 +238,7 @@ Infra 관점에서는?
 우리는 해당 툴이 `Desired State`에 **도달할 것을 보장한다**
 - **위 모든 툴을 사용하는 이유이다.**
 
-# AWS Infra Resource
+# 4. AWS Infra Resource
 
 #37 을 중심으로 AWS에서 사용하는 리소스를 설명한다
 
@@ -308,7 +308,7 @@ SSH 터널링 기술을 사용해 DBMS에게 요청을 전달한다
 
 위 모든 자원은 Terraform 을 통해 관리됩니다
 
-# CD Piepeline
+# 5. CD Piepeline
 
 우리가 구현하고자 하는 CD pipeline
 
@@ -413,7 +413,7 @@ Terraform을 통해 설치한다. (Terraform에 Desired State를 정의)
 3. `applications.yaml` 파일 `apply` 
 4. 위 정의된 Desired State(git-repo)대로 ArgoCD가 Cluster 자원을 관리 (해당 Repo에는 backend-pod, redis, alb 등이 선언되어 있다.)
 
-# Performance Test & Monitoring 
+# 6. Performance Test & Monitoring 
 
 ## 성능 테스트란 무엇인가
 
@@ -541,7 +541,7 @@ Terraform을 통해 설치한다. (Terraform에 Desired State를 정의)
 - Git actions 를 통해 자동화 가능
 
 
-# 그래서 인프라팀은 무슨일을 하는가?
+# 7. 그래서 인프라팀은 무슨일을 하는가?
 
 드디어 인프라팀이 무슨일을 하는가 설명이 가능하다.
 
