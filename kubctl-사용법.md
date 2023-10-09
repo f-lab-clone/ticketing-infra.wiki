@@ -6,6 +6,7 @@ curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip
 unzip awscliv2.zip
 sudo ./aws/install
 ```
+> https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
 
 ## aws-cli 설정
 
@@ -29,11 +30,14 @@ aws sts get-caller-identity
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
 sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
 ```
+> https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
 ## [kubectl 설정](https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/install-kubectl.html)
+
 ```bash
 aws eks update-kubeconfig --region ap-northeast-2 --name ticketing-main-eks
 ```
+> https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/install-kubectl.html
 
 설정 확인
 ```bash
@@ -45,12 +49,13 @@ ip-10-0-117-85.ap-northeast-2.compute.internal    Ready    <none>   3d16h   v1.2
 ip-10-0-78-58.ap-northeast-2.compute.internal     Ready    <none>   3d16h   v1.27.5-eks-43840fb
 ip-10-0-80-7.ap-northeast-2.compute.internal      Ready    <none>   3d16h   v1.27.5-eks-43840fb
 ```
+> 정상 출력 확인
 
 ## kubectl 기본 명령어
 
 검색을 통해 학습
 - 다만 `get`, `log`, `describe` 등을 중심으로 확인
-- `apply`, `delete`는 사용하지 않는다.
+- `apply`, `delete`는 사용하지 않는다
 
 ## 현재 Endpoint 확인
 
