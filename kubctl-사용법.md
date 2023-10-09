@@ -13,9 +13,8 @@ sudo ./aws/install
 ```bash
 aws configure
 ```
-> 해당 설정은 [eks_admin.tf](https://github.com/f-lab-clone/ticketing-infra/blob/main/src/terraform/iam_eks_admin.tf) 를 통해 생성한 유저의 키값을 주입
+- 해당 설정은 [eks_admin.tf](https://github.com/f-lab-clone/ticketing-infra/blob/main/src/terraform/iam_eks_admin.tf) 를 통해 생성한 유저의 키값을 주입 (인프라 엔지니어에게 문의)
 
-> 인프라 엔지니어에게 문의
 
 설정 확인 
 ```bash
@@ -54,16 +53,16 @@ aws eks update-kubeconfig --region ap-northeast-2 --name ticketing-main-eks
 > https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/install-kubectl.html
 
 설정 확인
+
 ```bash
 kubectl get node
 ```
-> 정상 출력 확인
 
 ## kubectl 기본 명령어
 
 검색을 통해 학습
 - 다만 `get`, `log`, `describe` 등을 중심으로 확인
-- `apply`, `delete`는 사용하지 않는다
+- `apply`, `delete` 등은 사용하지 않는다
 
 ## 현재 Endpoint 확인
 
