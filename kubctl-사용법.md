@@ -41,13 +41,7 @@ aws eks update-kubeconfig --region ap-northeast-2 --name ticketing-main-eks
 
 설정 확인
 ```bash
-> kubectl get node
-NAME                                              STATUS   ROLES    AGE     VERSION
-ip-10-0-105-132.ap-northeast-2.compute.internal   Ready    <none>   3d16h   v1.27.5-eks-43840fb
-ip-10-0-108-56.ap-northeast-2.compute.internal    Ready    <none>   2d22h   v1.27.5-eks-43840fb
-ip-10-0-117-85.ap-northeast-2.compute.internal    Ready    <none>   3d16h   v1.27.5-eks-43840fb
-ip-10-0-78-58.ap-northeast-2.compute.internal     Ready    <none>   3d16h   v1.27.5-eks-43840fb
-ip-10-0-80-7.ap-northeast-2.compute.internal      Ready    <none>   3d16h   v1.27.5-eks-43840fb
+kubectl get node
 ```
 > 정상 출력 확인
 
