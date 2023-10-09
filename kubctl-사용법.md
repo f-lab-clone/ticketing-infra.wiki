@@ -1,7 +1,3 @@
-# eksctl
-
-## 설정 방법
-
 ## [aws-cli 설치](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
 ```bash
