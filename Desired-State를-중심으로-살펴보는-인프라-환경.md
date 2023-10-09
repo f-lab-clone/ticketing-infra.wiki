@@ -1,3 +1,5 @@
+> https://github.com/f-lab-clone/ticketing-infra/issues/43 이슈로 부터 작성
+
 # 1. Terraform 
 
 Terraform을 통해 Infra as a code를 사용한다
