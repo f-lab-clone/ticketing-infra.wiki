@@ -74,6 +74,8 @@ NAME                                             STATUS   ROLES    AGE     VERSI
 ip-10-0-108-56.ap-northeast-2.compute.internal   Ready    <none>   2d22h   v1.27.5-eks-43840fb   10.0.108.56   3.37.46.92    Amazon Linux 2   5.10.192-183.736.amzn2.x86_64   containerd://1.6.19
 ```
 
+> 머니 이슈로 SPOT 인스턴스를 사용해서 Ingress용 Node가 매번 새로할당됩니다. 따라서 IP가 매번 바뀝니다.
+
 - Grafana 접속 경로: `http://EXTERNAL-IP:30000/`
 - ArgoCD 접속 경로: `http://EXTERNAL-IP:30001/`
 - Application 접속 경로: `http://EXTELRNAL-IP/`
